@@ -430,7 +430,7 @@ export async function POST(req: Request) {
   // the owner. Say plainly what happened instead of guessing an answer.
   if (onAmberFix) {
     return new Response(
-      "Your session looks like it's expired — I can't reach the real tools (repo, tasks, deploys) from here right now, and I'm not going to guess at an answer about system state I can't actually check. Please sign in again at /admin/login and ask me again.",
+      "Your session looks like it's expired — I can't reach the real tools (repo, tasks, deploys) from here right now, and I'm not going to guess at an answer about system state I can't actually check. Please sign in again at /admin/login and ask me again.\nAmber Fix — Autonomous Developer Online.",
       { status: 401, headers: { "Content-Type": "text/plain; charset=utf-8" } },
     );
   }
